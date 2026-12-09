@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Page defaults */
+body { @apply bg-paper text-ink font-sans antialiased; }
+
+/* Visible keyboard focus everywhere (accessibility) */
+:focus-visible { outline: 2px solid #2B4FD8; outline-offset: 2px; }
+
+/* Reusable component classes so pages stay readable */
+@layer components {
+  .btn { @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-medium transition-colors disabled:opacity-50; }
+  .btn-primary { @apply btn bg-accent text-white hover:bg-[#2342b8]; }
+  .btn-ghost { @apply btn border border-line bg-white text-ink hover:bg-accent-soft; }
+  .btn-danger { @apply btn border border-[#E3B8A0] bg-white text-warn hover:bg-[#FBEFE7]; }
+  .input { @apply w-full rounded-md border border-line bg-white px-3 py-2 text-sm; }
+  .panel { @apply rounded-lg border border-line bg-white; }
+}

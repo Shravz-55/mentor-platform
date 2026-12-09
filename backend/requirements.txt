@@ -1,0 +1,15 @@
+# Web framework + ASGI server (uvicorn[standard] includes WebSocket support)
+fastapi
+uvicorn[standard]
+# ORM + PostgreSQL driver
+sqlalchemy
+psycopg2-binary
+# Loads variables from the .env file
+python-dotenv
+# Password hashing and JWT tokens (auth)
+bcrypt
+PyJWT
+# Email validation for pydantic EmailStr
+email-validator
+# Only needed to run the smoke test (tests/smoke_test.py)
+httpx
